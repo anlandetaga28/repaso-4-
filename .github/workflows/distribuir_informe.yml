@@ -54,6 +54,8 @@ jobs:
         env:
           MODO_ENVIO: ${{ inputs.modo || 'real' }}
           SIMULAR_FALLA: ${{ inputs.simular_falla }}
+          EQUIPO: g02
+          INFORME: reports/informe_g02.pdf
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
           TEAMS_WEBHOOK_URL: ${{ secrets.TEAMS_WEBHOOK_URL }}
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
